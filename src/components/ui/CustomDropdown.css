@@ -1,0 +1,129 @@
+.custom-select-container{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    position: relative;
+}
+
+.custom-select-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.custom-select-item{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    gap: 10px;
+}
+
+.custom-input{
+    width: 100%;
+    padding: 10px 10px 10px 32px;
+    border: none;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    display: grid;
+    place-items: center;
+    margin: 0;
+    font: inherit;
+    color: currentColor;
+    width: 16px;
+    height: 16px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+}
+
+input[type="checkbox"]::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    transform: scale(0);
+    transition: 120ms transform ease-in-out;
+    box-shadow: inset 1em 1em green;
+    transform-origin: bottom left;
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+input[type="checkbox"]:checked::before {
+    transform: scale(1);
+}
+
+.tasks-dropdown-roll {
+    max-height: 130px;
+    overflow-y: auto;
+}
+
+.task-items{
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 8px;
+    gap: 8px;
+}
+
+.task-text.completed{
+    text-decoration: line-through;
+    color: #888;
+}
+
+.arrow-icon{
+    position: absolute;
+    margin-top: 10px;
+    left: 8px;
+    color: #555;
+    cursor: pointer;
+}
+
+.arrow-icon.active {
+    transform: rotate(180deg);
+}
+
+.footer-btns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    margin-top: auto;
+}
+
+.task-counter{
+    justify-content: flex-start;
+    font-size: 10px;
+}
+
+.center-btns {;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.right-btn {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.btn{
+    background-color: white;
+    border-radius: 4px;
+    padding: 5px;
+    cursor: pointer;
+    border: none;
+    font-size: 10px;
+}
+
+.btn:hover {
+    background-color: #f2f2f2;
+}
+
+.btn.active {
+    background-color: transparent;
+    border: 1px solid #333;
+}
