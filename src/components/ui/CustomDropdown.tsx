@@ -1,6 +1,6 @@
 import './CustomDropdown.css'
 import React, {useMemo, useState} from 'react';
-import DownArrow from '../../assets/icons/DownArrow.svg'
+import {ReactComponent as DownArrow} from '../../assets/icons/DownArrow.svg';
 import {Task} from "../../types/Task";
 import {Filter} from "../../types/Filter";
 
@@ -65,11 +65,9 @@ const CustomDropdown = () => {
         <div className='custom-select-container'>
             <div className='custom-select-content'>
                 <div className='custom-select-item'>
-                    <img
+                    <DownArrow
                         onClick={handleOpenTasks}
                         className={`arrow-icon ${isOpen ? 'active' : ''}`}
-                        src={DownArrow}
-                        alt="arrow"
                     />
                     <input
                         className='custom-input'
